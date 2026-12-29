@@ -1,0 +1,1848 @@
+[
+ {
+  "nombre": "Aitor Pineda Franco",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alberto Sánchez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 4,
+  "porcentaje": 62,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alex",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 29,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alex Moralo Peiri",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 37,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alexandra Campanudo",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 75,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alexis Fersan",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 8,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Alisa Chuchupaka",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Andrea Fernandez Viñuela",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Andrei Tataru",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Angel García",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 2,
+  "porcentaje": 21,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Angel Moralo",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Angela Tiban",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Anna Bertran Vallverdú",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Antonio Vega Gelens",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 56,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Arnau Hurtado",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Arnau Ming Pujol",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 10,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Aryaroo",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 56,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Atreyu Aguilera",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 75,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Aurelio Carmona",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Axel Gregori de Souza",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Amarillo/Negro",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Carmen Delgado Herrera",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Celia Perea Ceballos",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 2,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Cinta",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Cori V D",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Cristina Micaelo Martínez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 54,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Cristina Ruiz",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Dani Cano Queralt",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 4,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Darco",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Dbondar",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 17,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Diego Guerrero Torregrosa",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Diogo",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Dolors Riera",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Dtorre",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 2,
+  "porcentaje": 69,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Eder Prieto",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 69,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Elionai Júnior",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 71,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Elisabeth Grebol González",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Emma",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Enric",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Eric Araujo",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Fatima Cereto",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Fran Guerrero Gallego",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 29,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Francisco Durán Martínez",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 3,
+  "porcentaje": 17,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Francisco García Navarro",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 1,
+  "porcentaje": 73,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Franklin Wilkin",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Franz Cachi Huanca",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Negro",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Fumarranz",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Gimenezaguilolaura",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Guille",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 48,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Helen Jardi",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ibarzabal Sanchez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 87,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Iker Navarro",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Iryna Barannyk",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Isaque sartor",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 62,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Jaratgn",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 1,
+  "porcentaje": 52,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Javi Cortes",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 46,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Jonatas",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 77,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Jordi Marí Ferrer",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 63,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Jose Henrique Rodrigues",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 94,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Josep Aymami Nadal",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 19,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Juan Carlos Castro Sánchez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 2,
+  "porcentaje": 27,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Juan Daniel Montenegro Espinola",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 12,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Julio",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Julio moises",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Laia Saludes López",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 54,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Laura Fernández",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Luan Cruz",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 25,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Lucas Da Silva",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Lucia García Gandía",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Luis",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Luis Tape",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 31,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Manel Fernández",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 21,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Marc Mourelo Serrano",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 4,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "María José Matamoros Carceller",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Maslikfoto",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 75,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Matheus Santos",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 40,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Mauri",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Negro",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Micael Navarro Alves Espindola Maculo",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 27,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Miquel López Calvet",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 21,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Mireia Fernandez Martinez",
+  "modalidad": [
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Moc Mango",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Mouhamed Ndiaye",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 54,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Natalia",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 2,
+  "porcentaje": 85,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Natalia Mirreyes",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Natasha",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Nicoracibe",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 4,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Nil Luna Lopez",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Gris",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Noa Compte Duran",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 23,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Nuria Clemente Bosch",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 85,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Olivx",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 29,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Oscar Dufour Cordoba",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 2,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Padilla Morales",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 6,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Patri",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 33,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Patrick Freire",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Negro",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Patrício Freire",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pau Chaser",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 6,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pau Sanchez Martinez",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Paula Gomariz",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 2,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Paula Torre Pardo",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 92,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Paula Zucar Sancho",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Gris",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pavlo Polishchuk",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pedro Palacios Vázquez",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 29,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pedro Piccoli",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 67,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pep Nievas",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 2,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Pepito",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Negro",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "POL BRAVO TAPIA",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Rafa Gonzalez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 8,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Rodolfo Sartor",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 44,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ronald Riedel",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 13,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ronin#03",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Marrón",
+  "grau": 0,
+  "porcentaje": 12,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ruben Juncosa Garcia-mora",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 17,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Salvador Batista Kormilitsyna",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA",
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Marrón",
+  "grau": 1,
+  "porcentaje": 62,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Santiago Henao Ramírez",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 33,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Santiago Matheus",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Sara Marí Zara",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Sarlemari",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 40,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Scott Ausburn",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Morado",
+  "grau": 2,
+  "porcentaje": 90,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Sergi Sorribes",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 4,
+  "porcentaje": 83,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Siavillafdez",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Siscu Fernandez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 2,
+  "porcentaje": 4,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Sonia Ortiz García",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Soraya Ortiz Garcia",
+  "modalidad": [
+   "Funcional"
+  ],
+  "grupo": "Adultos",
+  "faixa": null,
+  "grau": null,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Swell",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Negro",
+  "grau": 3,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Thais Martra",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Unai Navarro",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Unax López Molina",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ureelio Eustaquio",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 3,
+  "porcentaje": 83,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Valeria Espinal",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Víctor Filella Fernández",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Azul",
+  "grau": 1,
+  "porcentaje": 15,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Xavi ibars",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 0,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Yaiza Navarro",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Yi nuo Ye",
+  "modalidad": [
+   "Kids"
+  ],
+  "grupo": "Kids",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": null,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Yulia Maslik",
+  "modalidad": [
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 73,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Àlex Munté Pérez",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 1,
+  "porcentaje": 25,
+  "estado": "activo",
+  "activo": true
+ },
+ {
+  "nombre": "Ángel",
+  "modalidad": [
+   "Funcional",
+   "Jiu-Jitsu",
+   "No-Gi",
+   "MMA"
+  ],
+  "grupo": "Adultos",
+  "faixa": "Blanco",
+  "grau": 0,
+  "porcentaje": 85,
+  "estado": "activo",
+  "activo": true
+ }
+]
